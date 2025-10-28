@@ -3,6 +3,7 @@
 ## Description: TicketApp — Vue (CDN, single-file)
 This is the Vue 3 implementation delivered as a single HTML file using the Vue global CDN build. No build step is required — open `index.html` directly or serve it via a static server.
 
+## Domain: https://hng13-stage2c-devops-qkah.vercel.app/
 ## Quick Start
 - Double-click `vue/index.html` to open in your browser.
  
